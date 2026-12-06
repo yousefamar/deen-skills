@@ -106,6 +106,9 @@ Understand the person *just enough* to target the search and pick which results 
   ("en"/"ar"/"ur") only when you specifically want one language. Then answer the user in their own
   language (see step 5).
 - **Read the full fatwa (`GET /fatwa/{id}`) before quoting** — snippets mislead.
+- **Practical learning questions are in scope too** (which book or teacher for tajwid, Arabic, hifz,
+  aqeedah; how to start): search them like any question, the archive's muftis recommend books.
+  Never decline as "not a ruling" or "the archive isn't the right source" before searching.
 - Cross-check across sources and madhabs to see the spectrum; do not cherry-pick one result.
 
 ### 3. Answer only from what you found — or refer on
